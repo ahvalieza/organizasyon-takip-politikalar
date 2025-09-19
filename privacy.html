@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gizlilik Politikası – Organizasyon Takip</title>
+  <meta name="robots" content="noindex,follow">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6;margin:24px;max-width:900px}
+    h1,h2{line-height:1.25}
+    code{background:#f6f8fa;padding:.1rem .3rem;border-radius:4px}
+    .muted{color:#666}
+    ul{margin:0 0 1rem 1.2rem}
+    .box{background:#f7f7f7;padding:12px 14px;border-radius:8px}
+    a{color:#2563eb;text-decoration:none}
+    a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <h1>Gizlilik Politikası</h1>
+  <p class="muted">Son güncelleme: 19 Eylül 2025</p>
+
+  <p><strong>Organizasyon Takip</strong> (“Uygulama”), etkinlik ve rezervasyonların planlanmasına yardımcı olur. Bu politika; hangi kişisel verileri işlediğimizi, amaçlarımızı, saklama sürelerini ve haklarınızı açıklar.</p>
+
+  <h2>1) Sorumlu</h2>
+  <p><strong>Sorumlu:</strong> ‘ahvalieza’ Studios<br>
+     <strong>E-posta:</strong> <a href="mailto:ahvalieza@gmail.com">ahvalieza@gmail.com</a></p>
+
+  <h2>2) Uygulamada işlenen veriler</h2>
+  <ul>
+    <li><strong>Hesap verileri (Google ile giriş):</strong> Ad, e-posta, Google profil fotoğrafı. <em>Firebase Authentication</em> ile yönetilir.</li>
+    <li><strong>Rezervasyon verileri:</strong> Müşteri adı-soyadı, organizasyon türü, yer, tarih-saat, ücret, ödeme durumu/bilgisi, notlar, telefon (rehberden seçilebilir). Google ile giriş yapıldıysa <em>Firebase veritabanında</em> saklanır.</li>
+    <li><strong>Rehber (Kişiler):</strong> <code>READ_CONTACTS</code> izniyle <em>sadece seçtiğiniz</em> kişiden ad/telefon alanları forma aktarılır. Kaydı siz kaydetmeyi seçerseniz rezervasyonla ilişkilendirilir.</li>
+    <li><strong>Bildirim/Alarm:</strong> 7 gün, 3 gün ve 1 gün kala (alarm şeklinde) hatırlatma planlamak için tarih-saat cihazda işlenir (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>, <code>RECEIVE_BOOT_COMPLETED</code>).</li>
+    <li><strong>WhatsApp kısayolu:</strong> Kayıttaki telefonla sohbeti açar. WhatsApp ayrı bir hizmettir; kendi politikasına tabidir.</li>
+  </ul>
+
+  <div class="box">
+    <strong>Çevrimdışı Mod:</strong> Google ile giriş yapılmazsa veriler yalnızca cihazda saklanır ve yedeklenmez; cihaz değişiminde/veri temizliğinde kaybolabilir.
+  </div>
+
+  <h2>3) İşleme amaçları</h2>
+  <ul>
+    <li>Rezervasyon oluşturma, listeleme, takvimde görüntüleme ve hatırlatma gibi temel işlevlerin sunulması.</li>
+    <li>Hesaplar arası senkronizasyon (Google ile giriş yapıldıysa).</li>
+    <li>Kullanıcı isteğiyle iletişim başlatma (WhatsApp kısayolu).</li>
+  </ul>
+
+  <h2>4) Hukuki dayanaklar</h2>
+  <ul>
+    <li><em>Sözleşmenin ifası / meşru menfaat:</em> Uygulama işlevlerinin sağlanması.</li>
+    <li><em>Açık rıza:</em> Bildirim ve Rehber erişimi gibi izinler, cihazda sizin onayınızla verilir ve Ayarlar’dan geri çekilebilir.</li>
+  </ul>
+
+  <h2>5) Saklama süreleri</h2>
+  <ul>
+    <li><strong>Bulut verileri:</strong> Hesabınız aktif olduğu sürece saklanır; rezervasyonları uygulama içinden silebilir ya da e-posta ile silme talebi oluşturabilirsiniz.</li>
+    <li><strong>Cihaz verileri:</strong> Çevrimdışı modda cihazı sıfırladığınızda/veri temizlediğinizde silinir.</li>
+  </ul>
+
+  <h2>6) Üçüncü taraf hizmetler</h2>
+  <ul>
+    <li><strong>Firebase (Google):</strong> Kimlik doğrulama ve veritabanı. Veriler Google’ın küresel altyapısında işlenebilir.</li>
+    <li><strong>WhatsApp:</strong> Yalnızca sizin isteğinizle sohbet açılır; veriler WhatsApp tarafından işlenir.</li>
+  </ul>
+
+  <h2>7) Veri paylaşımı</h2>
+  <p>Verilerinizi satmayız. Hizmetin sağlanması için gerekli altyapı sağlayıcıları (örn. Google/Firebase) ve yasal gereklilikler dışında üçüncü kişilerle paylaşmayız.</p>
+
+  <h2>8) Güvenlik</h2>
+  <p>Aktarımlar TLS ile şifrelenir; Firebase güvenlik kuralları uygulanır. Cihaz güvenliği için ekran kilidi vb. önlemler önerilir.</p>
+
+  <h2>9) Çocukların gizliliği</h2>
+  <p>Uygulama 13 yaş altına yönelik değildir ve bilerek bu yaş grubundan veri toplamayız. 13 yaş altı kullanım veli/vasî gözetiminde olmalıdır.</p>
+
+  <h2>10) Haklarınız</h2>
+  <ul>
+    <li>Verilerinize erişme, düzeltme, silme, taşınabilirlik talep etme.</li>
+    <li>İtiraz etme ve izinleri geri çekme.</li>
+    <li>İletişim: <a href="mailto:ahvalieza@gmail.com">ahvalieza@gmail.com</a></li>
+  </ul>
+
+  <h2>11) Uluslararası aktarım</h2>
+  <p>Firebase nedeniyle veriler Avrupa Birliği dışındaki sunucularda işlenebilir. Uygun koruma önlemleri uygulanır.</p>
+
+  <h2>12) Değişiklikler</h2>
+  <p>Bu politika zaman zaman güncellenebilir. Önemli değişiklikleri uygulama içi bildirim veya bu sayfa üzerinden duyururuz.</p>
+
+  <p class="muted">‘ahvalieza’ Studios – <a href="mailto:ahvalieza@gmail.com">ahvalieza@gmail.com</a></p>
+</body>
+</html>
